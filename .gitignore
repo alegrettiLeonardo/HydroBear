@@ -1,0 +1,10 @@
+build/
+baseline_src/
+__pycache__/
+*.pyc
+/jfo_verification_*.csv
+/reynolds_verification.csv
+/out/negative_inputs.json
+/energy_verification.csv
+bin/
+obj/
